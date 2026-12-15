@@ -90,24 +90,36 @@
 |бич<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|писать|
 |умш<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|читать|
 |кел<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|говорить|
-|хәләх<sup style="color: red;">o</sup>||
-|ид<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>||
-|уух<sup style="color: red;">o</sup>||
-|суух<sup style="color: red;">o</sup>||
-|кевт<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>||
-|йов<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>||
-|гүүх<sup style="color: red;">o</sup>||
-|авх<sup style="color: red;">o</sup>||
-|өгх<sup style="color: red;">o</sup>||
-|боох<sup style="color: red;">o</sup>||
-|тәәл<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>||
-|цә||
-|хот<sup style="color: red;">o</sup>||
-|үз<sup style="color: red;">o</sup>г||
-|дегт<sup style="color: red;">o</sup>р||
-|хурд<sup style="color: red;">o</sup>н||
-|өдм<sup style="color: red;">o</sup>г||
-|үг<sup style="color: red;">o</sup>||
+|хәләх<sup style="color: red;">o</sup>|смотреть|
+|ид<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|принимать пищу|
+|уух<sup style="color: red;">o</sup>|пить, выпивать|
+|суух<sup style="color: red;">o</sup>|сидеть|
+|кевт<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|лежать|
+|йов<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|идти, отправлятся в дорогу|
+|гүүх<sup style="color: red;">o</sup>|бежать, бегать|
+|авх<sup style="color: red;">o</sup>|брать, принимать|
+|өгх<sup style="color: red;">o</sup>|отдавать|
+|боох<sup style="color: red;">o</sup>|завязывать|
+|тәәл<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|развязывать, распутывать|
+|цә|чай|
+|хот<sup style="color: red;">o</sup>|еда|
+|үз<sup style="color: red;">o</sup>г|буква, буквы(по контексту)|
+|дегт<sup style="color: red;">o</sup>р|книга|
+|хурд<sup style="color: red;">o</sup>н|быстро|
+|өдм<sup style="color: red;">o</sup>г|хлеб|
+|үг<sup style="color: red;">o</sup>|слово, слова|
 
 > [!Note]
 > Практически все буквы "л", кроме заимствованных слов произносятся мягко
+
+> [!Note]
+> В калмыцком языке, ударение падает только на паследний слог
+
+Снова вспоминаем про поровозик
+идх кергтә - нужно покушать
+
+Теперь присоединяем существительное. И теперь сущ. становится главным
+
+үг бичх кергтә - слово нужно записать(но на русском, нужно певеодить нооборот)
+
+сән бәәтн - досвидание
