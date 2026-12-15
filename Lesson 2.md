@@ -82,3 +82,32 @@
 2. ээх<sup style="color: red;">o</sup> йос<sup style="color: red;">o</sup>та - обязан согреть
 3. ээх<sup style="color: red;">o</sup> зөвтә - хорошо было бы согреть
 
+![alt text](pictures/image.png)
+
+Новые слова
+|Слово на калмыцком|Перевод|
+|----|----|
+|бич<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|писать|
+|умш<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|читать|
+|кел<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|говорить|
+|хәләх<sup style="color: red;">o</sup>||
+|ид<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>||
+|уух<sup style="color: red;">o</sup>||
+|суух<sup style="color: red;">o</sup>||
+|кевт<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>||
+|йов<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>||
+|гүүх<sup style="color: red;">o</sup>||
+|авх<sup style="color: red;">o</sup>||
+|өгх<sup style="color: red;">o</sup>||
+|боох<sup style="color: red;">o</sup>||
+|тәәл<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>||
+|цә||
+|хот<sup style="color: red;">o</sup>||
+|үз<sup style="color: red;">o</sup>г||
+|дегт<sup style="color: red;">o</sup>р||
+|хурд<sup style="color: red;">o</sup>н||
+|өдм<sup style="color: red;">o</sup>г||
+|үг<sup style="color: red;">o</sup>||
+
+> [!Note]
+> Практически все буквы "л", кроме заимствованных слов произносятся мягко
