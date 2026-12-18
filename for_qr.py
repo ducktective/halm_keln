@@ -7,7 +7,7 @@ qr = qrcode.QRCode(
     box_size = 5,
 )
 
-qr.add_data('https://www.youtube.com/watch?v=zc12_pfjjZc')
+qr.add_data('https://www.youtube.com/watch?v=GtKm6ylFNOg')
 
 img = qr.make_image(fill_color="black", back_color="white")
-img.save(r".\\pictures\\link_to_lesson_2.png")
+img.save(r".\\pictures\\link_to_lesson_3.png")
