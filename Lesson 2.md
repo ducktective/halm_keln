@@ -116,7 +116,7 @@
 |авх<sup style="color: red;">o</sup>|брать, принимать|
 |өгх<sup style="color: red;">o</sup>|отдавать|
 |боох<sup style="color: red;">o</sup>|завязывать|
-|тәәл<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|развязывать, распутывать|
+|тәәл<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|снимать,развязывать, распутывать|
 |цә|чай|
 |хот<sup style="color: red;">o</sup>|еда|
 |үз<sup style="color: red;">o</sup>г|буква, буквы(по контексту)|
