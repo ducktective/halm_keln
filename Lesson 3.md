@@ -19,7 +19,7 @@
 Представим, что есть ровестник или близкий человек. Нужно заставить его что-то сделать.
 Тогда мы просто отбрасываем "х"
 и получается
-бич<sup style="color: red;">o</sup>х - пиши
+бич<sup style="color: red;">o</sup> - пиши
 ав<sup style="color: red;">o</sup> - возьми
 бо<sup style="color: red;">o</sup>
 тәәл<sup style="color: red;">o</sup>
