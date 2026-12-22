@@ -41,3 +41,4 @@ git
 |Слово на калмыцком|Перевод|
 |----|----|
 |бич<sup style="color: red;">o</sup>х<sup style="color: red;">o</sup>|писать|
+
