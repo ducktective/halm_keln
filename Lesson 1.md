@@ -2,7 +2,7 @@
 
 Начинаем с [видео](https://www.youtube.com/watch?v=xM9x9oJ8Pko&list=PLl58IeyE9-HxTte9IRClUBbrvU_F9WG35&ab_channel=BumbaMediaholding) Ссылка на youtube
 
-![alt text](link_to_first_video.png)
+![alt text]((pictures/link_to_first_video.png)
 
 
 Данный файл был записан с видео лекции от Генадия Корнеева. + немного откуда-то ещё))
